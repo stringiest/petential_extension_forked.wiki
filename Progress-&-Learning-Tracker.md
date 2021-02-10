@@ -1,4 +1,4 @@
 Weds, 10 Feb
-- Lucy
+- Lucy: initially had problems with the app not adding food or walks.  The initial post worked, but all subsequent ones failed.  It transpired that our app doesn't work on Firefox!  Loaded the webpage in Chromium and all okay.
 - Melissa: wrote a dummy failing test, but encountered this error "Creating test database for alias 'default'...
 Got an error creating the test database: permission denied to create database". Going into PSQL and adding this command `ALTER USER postgres CREATEDB;` worked. Thank you to [StackOverflow](https://stackoverflow.com/questions/14186055/django-test-app-error-got-an-error-creating-the-test-database-permission-deni). 
