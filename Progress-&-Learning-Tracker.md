@@ -5,7 +5,7 @@ Got an error creating the test database: permission denied to create database". 
 
 Thurs, 11 Feb
 - Georgie:
-- Mel: We used this [tutorial](https://www.valentinog.com/blog/testing-django/) to understand what we need to test and learned that we need to test. You should test all aspects of your own code, but not any libraries or functionality provided as part of Python or Django.
+- Mel: We used this [tutorial](https://www.valentinog.com/blog/testing-django/) to understand what we need to test and learned that we need to test our views. You should test all aspects of your own code, but not any libraries or functionality provided as part of Python or Django.
 
 Useful Links:
 https://medium.com/plusteam/pytest-beginners-guide-9fb9451706bf
