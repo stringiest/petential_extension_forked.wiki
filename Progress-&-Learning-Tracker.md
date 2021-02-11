@@ -4,10 +4,12 @@ Weds, 10 Feb
 Got an error creating the test database: permission denied to create database". Going into PSQL and adding this command `ALTER USER postgres CREATEDB;` worked. Thank you to [StackOverflow](https://stackoverflow.com/questions/14186055/django-test-app-error-got-an-error-creating-the-test-database-permission-deni). 
 
 Thurs, 11 Feb
-- Georgie:
+- Georgie: We wanted to start with a test for something which wasn't dependent on anything so we chose the pack model. I used this [testing tutorial](https://realpython.com/testing-in-django-part-1-best-practices-and-examples/#testing-models) to help guide us and we managed to get a passing test! To get the test for our unique code generator we stubbed it using seeded randomness, which was explained in the [W3 tutorial](https://www.w3schools.com/python/ref_random_seed.asp)
 - Mel: We used this [tutorial](https://www.valentinog.com/blog/testing-django/) to understand what we need to test and learned that we need to test our views. You should test all aspects of your own code, but not any libraries or functionality provided as part of Python or Django.
 
 Useful Links:
 https://medium.com/plusteam/pytest-beginners-guide-9fb9451706bf
 https://www.youtube.com/watch?v=_rLPDxpXIFc
 https://www.obeythetestinggoat.com/book/chapter_post_and_database.html
+https://realpython.com/testing-in-django-part-1-best-practices-and-examples/#testing-models
+https://www.w3schools.com/python/ref_random_seed.asp
