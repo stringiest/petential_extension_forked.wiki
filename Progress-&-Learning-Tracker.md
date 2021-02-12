@@ -15,5 +15,4 @@ https://realpython.com/testing-in-django-part-1-best-practices-and-examples/#tes
 https://www.w3schools.com/python/ref_random_seed.asp
 
 Fri, 12 Feb
-- Lucy:
-https://www.dev2qa.com/how-to-use-django-test-client-to-test-views/
+- Lucy: Using the coverage html report we established that the area of lowest coverage was the view.py file, where our business logic is stored.  We initially wrote tests for 'JoinPackView', covering the three possible scenarios for joining a pack: no pack code entered, invalid code entered or valid code entered.  We used this [testing article](https://www.dev2qa.com/how-to-use-django-test-client-to-test-views/) to understand the format of the tests.
