@@ -13,3 +13,7 @@ https://www.youtube.com/watch?v=_rLPDxpXIFc
 https://www.obeythetestinggoat.com/book/chapter_post_and_database.html
 https://realpython.com/testing-in-django-part-1-best-practices-and-examples/#testing-models
 https://www.w3schools.com/python/ref_random_seed.asp
+
+Fri, 12 Feb
+- Lucy:
+https://www.dev2qa.com/how-to-use-django-test-client-to-test-views/
